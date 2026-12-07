@@ -52,11 +52,15 @@
 | **EDIO app** | Repair-training app for TV technicians, live on Google Play: courses, AI "Ask" bot, events, firmware marketplace, USB & ADB device control | Expo · React Native · Supabase · Razorpay · Firebase |
 | **EDIO Repair Lab** | Windows toolkit for chip programming, hex editing, UART logs with AI analysis, licensing and verified auto-updates | C# · .NET 8 · Python |
 | **SmartClone Event** | QR-first checkout and dispatch used on a live event floor in Mumbai | Next.js · Supabase · Zoho Payments |
+| **[edio.in](https://www.edio.in)** | EDIO's company website: static, 3D product models, consent-gated analytics | HTML · CSS · JS · model-viewer |
+| **EDIO Technical Conclave** | Event registration with Zoho Payments, plus a QR check-in lookup that sends each attendee to the right desk | HTML/JS · Next.js · Supabase |
 | **EDIO ERP** | HR + payroll portal: attendance, approvals, reimbursements, encrypted PII, audit log | Next.js · Prisma · Zod |
 | **Andhra Rahasya** | Table-QR dine-in ordering with a realtime kitchen queue | Next.js · Supabase Realtime · Razorpay |
-| **[Sunil ♥ Priya wedding](https://sunil-priya-wedding.vercel.app)** | Mobile-first wedding website | JavaScript · Vercel |
+| **[wedding-freelance](https://sunil-priya-wedding.vercel.app)** | Mobile-first event website for a client | JavaScript · Vercel |
 | **[aadai](https://aadaistore.in)** | Shopify storefront for a clothing brand | Shopify |
+| **[Indigo Textiles](https://indigotextiles.vercel.app)** | Storefront + export showcase for a Karur home-textile manufacturer | Next.js 15 · React 19 · Vite |
 | **weather-etl** | Open-Meteo → Pandas → DuckDB pipeline with SQL modeling and window functions, scheduled with cron | Python · Pandas · DuckDB · SQL |
 | **[ai-customer-support-agent](https://github.com/priyadharshiniM-19/ai-customer-support-agent)** | RAG customer-support agent for a restaurant | Flask · LangChain · Ollama · ChromaDB |
+| **[research-ai-agent](https://github.com/priyadharshiniM-19/research-ai-agent)** | Gemini research agent with web search, Wikipedia and a save tool | Flask · LangChain · Gemini |
 
 <sub>Most of my day-to-day work lives in private company and client repos. I'm happy to walk through it.</sub>
