@@ -1,6 +1,6 @@
 # Priyadharshini M
 
-I'm a full-stack engineer from Karur, Tamil Nadu. At EDIO I build the software that sits
+I'm a full-stack engineer from chennai, Tamil Nadu. At EDIO I build the software that sits
 next to repair hardware: a mobile app, the backend behind it, and whatever the hardware
 team needs by the time a new board arrives. It's a small team, so I usually own a feature
 end to end, from the database rules to the release build. And yes, I still ship on Fridays.
