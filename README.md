@@ -1,7 +1,5 @@
 # Priyadharshini M
 
-Most people call me pd.
-
 I'm a full-stack engineer from Karur, Tamil Nadu. At EDIO I build the software that sits
 next to repair hardware: a mobile app, the backend behind it, and whatever the hardware
 team needs by the time a new board arrives. It's a small team, so I usually own a feature
